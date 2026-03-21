@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/2GzK8MHN)
 ## Overview
 
 In this lab, you will build a complete automated test suite for your Flask application.
@@ -15,9 +16,12 @@ The goal is to make your app testable without real Firebase credentials or netwo
 
 ## Quick Setup (One-Time)
 
+0. Open powershell(x86), cd to main folder
+
 1. Create and activate a virtual environment:
    - python -m venv .venv
-   - .\\.venv\\Scripts\\Activate.ps1
+   - Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+   - .venv\Scripts\Activate.ps1
 
 2. Install dependencies:
    - pip install -r requirements.txt
